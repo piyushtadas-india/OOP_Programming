@@ -1,0 +1,99 @@
+    1]  What is an interface in Java?
+
+  ---> An interface in Java is a blueprint of a class that contains only abstract methods (before Java 8)
+     and static/default methods (after Java 8). 
+  ---> It is used to achieve 100% abstraction and multiple inheritance in Java.
+
+
+
+     2] Can we create an object of an interface?
+     
+    ---> No, 
+    ---> because it only contains method Declaration (No implementations) 
+       However, we can create object of a class that implements the interface.
+       
+     3]   Can an interface have constructors in Java?
+    ---> No 
+    ---> because they cannot be instantiated (obj) instance variable cannot be instantiated.
+    
+    
+    4]  What happens if a class implements an interface but does not provide method definitions?
+    ---> If a class does not provide implementations for all abstract methods of an interface, 
+         then the class must be declared as abstract.
+
+
+    5]  Can an interface extend another interface?
+    ---> Yes 
+    ---> By using "extends" keyword.
+
+
+    5.1] Can an interface implement another interface?
+   ---> No,
+   --->an interface cannot implement another interface because an interface does not provide method bodies.
+         It can only extend another interface.
+    
+    
+    
+    
+    6] Can a class implement multiple interfaces?
+    ---> Yes 
+    ---> class can implement multiple interfaces using comma (,).
+     
+        
+    7]  What is the default method in an interface? (Java 8 Feature)
+    ---> A default method in an interface allows method implementation 
+           inside the interface itself (introduced in Java 8). 
+
+
+    8]  What is a static method in an interface?
+    ---> A static method in an interface is a method that belongs to the interface itself
+          and cannot be overridden by implementing classes.
+
+
+    9] What happens if two interfaces have the same method and a class implements both?
+    ---> If two interfaces have the same method signature, 
+          the implementing class only needs to provide one implementation.
+
+    10] Can we declare variables in an interface?
+    ---> Yes, but all variables in an interface are implicitly public static final (constants).
+
+    
+     11] Can a class extend another class and implement an interface at the same time?
+     ---> Yes, a class can extend a class and implement an interface simultaneously.
+     
+     Example :-   class Dog extends Parent implements Animal
+
+
+     12] Can interfaces have private methods in Java?
+     ---> Yes, 
+     ----> from Java 9 onward, interfaces can have private methods 
+            (used inside default or static methods).
+
+
+     13] How does an interface support multiple inheritance ?
+     ---> class cannot inherit multiple classes
+     ---> but class can implement multiple interface.
+     ---> this way , multiple inheritance is achive through interface.
+
+
+
+           Final Summary:
+           
+    ✔ Interfaces provide 100% abstraction.
+	
+	✔ Interfaces support multiple inheritance.
+	
+	✔ Default and static methods were introduced in Java 8.
+	
+	✔ Private methods were introduced in Java 9.
+	
+	✔ Functional interfaces have only one abstract method.
+
+
+
+
+
+
+
+
+
